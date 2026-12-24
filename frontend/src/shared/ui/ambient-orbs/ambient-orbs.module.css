@@ -1,0 +1,25 @@
+.orb {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(120px);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.35;
+}
+
+.orb1 {
+  width: 500px;
+  height: 500px;
+  background: var(--yellow);
+  top: -180px;
+  right: -140px;
+}
+
+.orb2 {
+  width: 400px;
+  height: 400px;
+  background: #ff8a00;
+  bottom: -200px;
+  left: -160px;
+  opacity: 0.18;
+}

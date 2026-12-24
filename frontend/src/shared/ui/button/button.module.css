@@ -1,0 +1,46 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 32px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.98rem;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: 0.2s;
+  border: 1px solid transparent;
+  font-family: inherit;
+}
+
+.primary {
+  background: var(--yellow);
+  color: #0a0a0c;
+}
+
+.primary:hover {
+  box-shadow: 0 0 28px var(--glow);
+  transform: translateY(-2px);
+}
+
+.outline {
+  border-color: rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text);
+}
+
+.outline:hover {
+  border-color: var(--yellow);
+  color: var(--yellow);
+}
+
+.pill {
+  padding: 10px 20px;
+  font-size: 0.88rem;
+  background: var(--yellow);
+  color: #0a0a0c;
+}
+
+.pill:hover {
+  box-shadow: 0 0 24px var(--glow);
+}

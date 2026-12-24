@@ -1,0 +1,7 @@
+.accent {
+  color: var(--yellow);
+}
+
+.glow {
+  text-shadow: 0 0 30px var(--glow);
+}
